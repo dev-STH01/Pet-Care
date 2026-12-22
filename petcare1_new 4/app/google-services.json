@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "356846987565",
+    "project_id": "login1-d3be4",
+    "storage_bucket": "login1-d3be4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:356846987565:android:c9c19cfddc49faf3584ba4",
+        "android_client_info": {
+          "package_name": "com.example.petcare1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8MEE0ysxmZzloUsNjRanyxJsfSCJOiWw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
