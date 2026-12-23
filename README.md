@@ -1,4 +1,4 @@
-#Pet Care Application
+# Pet Care Application
 
 An Android-based application designed to connect pet owners with pet care service providers, making pet management and service booking easier.
 
